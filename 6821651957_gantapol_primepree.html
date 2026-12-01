@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewpoint" content="width=ddevice-width, initial-scale=1.0">
+    <title>registerDBD</title>
+</head>
+<body>
+
+<h3>DBD กรมพัฒนาธุรกิจการค้า</h2>
+<h2>**หากท่านต้องการคำแนะนำในการกรอกข้อมูลหัวข้อใด ท่านสามารถชี้ที่ไอคอน</h2>
+
+ <form id="register">
+
+    <fieldset>
+        <legend>USERNAME & PASSWORD</legend>
+
+        <label for="email">อีเมล *</label><br>
+        <input type="email" id="email" name="email" required>
+        <button type="button">ยืนยันอีเมล</button>
+        <br><br>
+
+        <label for="username">รหัสผู้ใช้ (User Name) *</label><br>
+        <input type="text" id="username" name="username"
+               required minlength="4" maxlength="20"
+               pattern="[a-zA-Z0-9_]+"
+               title="ใช้ภาษาอังกฤษ ตัวเลข และ _ ความยาว 4-20 ตัว">
+        <br><br>
+
+        <label for="password">รหัสผ่าน *</label><br>
+        <input type="password" id="password" name="password"
+               required minlength="8">
+        <br><br>
+
+        <label for="confirm">ยืนยันรหัสผ่าน *</label><br>
+        <input type="password" id="confirm" name="confirm"
+               required minlength="8">
+        <br><br>
+
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+        <legend>ข้อมูลบุคคล</legend>
+
+        <label for="country">ประเทศที่ออกเอกสาร *</label><br>
+        <select id="country" name="country" required>
+            <option value="ไทย">ไทย</option>
+            <option value="อื่นๆ">อื่น ๆ</option>
+        </select>
+        <br><br>
+
+        <label for="document">เอกสารยืนยันตัวตน *</label><br>
+        <select id="document" name="document" required>
+            <option value="บัตรประชาชน">บัตรประจำตัวประชาชน</option>
+            <option value="passport">หนังสือเดินทาง</option>
+        </select>
+        <br><br>
+
+        <label for="idcard">เลขประจำตัวประชาชน *</label><br>
+        <input type="text" id="idcard" name="idcard"
+               maxlength="13" minlength="13"
+               pattern="[0-9]{13}"
+               inputmode="numeric"
+               placeholder="กรอกตัวเลข 13 หลัก"
+               title="กรอกตัวเลข 13 หลักเท่านั้น"
+               required>
+        <br><br>
+
+        <label for="title">คำนำหน้าชื่อ *</label><br>
+        <select id="title" name="title" required>
+            <option value="">เลือก</option>
+            <option>นาย</option>
+            <option>นาง</option>
+            <option>นางสาว</option>
+        </select>
+        <br><br>
+
+        <label for="firstname">ชื่อ (ภาษาไทย) *</label><br>
+        <input type="text" id="firstname" name="firstname" required>
+        <br><br>
+
+        <label for="lastname">นามสกุล (ภาษาไทย) *</label><br>
+        <input type="text" id="lastname" name="lastname" required>
+        <br><br>
+
+        <label for="engname">ชื่อ (ภาษาอังกฤษ) *</label><br>
+        <input type="text" id="engname" name="engname"
+               pattern="[a-zA-Z ]+" required>
+        <br><br>
+
+        <label for="englastname">นามสกุล (ภาษาอังกฤษ) *</label><br>
+        <input type="text" id="englastname" name="englastname"
+               pattern="[a-zA-Z ]+" required>
+        <br><br>
+
+        <label for="birthday">วัน/เดือน/ปีเกิด *</label><br>
+        <input type="date" id="birthday" name="birthday"
+               min="1956-12-02" max="2008-12-01" required>
+        <br><br>
+
+        <label>เพศ *</label><br>
+        <input type="radio" name="gender" value="ชาย" required> ชาย
+        <input type="radio" name="gender" value="หญิง"> หญิง
+        <br><br>
+
+        <label for="job">อาชีพ *</label><br>
+        <select id="job" name="job" required>
+            <option value="">เลือก</option>
+            <option>นักเรียน / นักศึกษา</option>
+            <option>ข้าราชการ</option>
+            <option>พนักงานบริษัท</option>
+            <option>ธุรกิจส่วนตัว</option>
+            <option>อื่น ๆ</option>
+        </select>
+        <br><br>
+
+    </fieldset>
+
+    <br>
+
+    <input type="submit" value="บันทึก">
+    <input type="reset" value="ล้างข้อมูล">
+
+ </form>
+
+</body>
+</html>
